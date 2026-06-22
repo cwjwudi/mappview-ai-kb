@@ -1,0 +1,663 @@
+{
+  "DatatypeAreaReference": {
+    "name": "AreaReference",
+    "id": "DatatypeAreaReference",
+    "description": "This data type must contain a string consisting of an area ID. For additional information, see Layouts and areas .",
+    "examples": []
+  },
+  "DatatypeArray": {
+    "name": "Array",
+    "id": "DatatypeArray",
+    "description": "An array is a collection of values of a data type. The length of an array is variable. Examples: Example 1: [1,2,3,4] Example 2: [\"Product A\",\"Product B\",\"Product C\"] Example 3: [true, true, false, true, false]",
+    "examples": [
+      "Example 1: [1,2,3,4]",
+      "Example 2: [\"Product A\",\"Product B\",\"Product C\"]",
+      "Example 3: [true, true, false, true, false]"
+    ]
+  },
+  "DatatypeArrayNode": {
+    "name": "ArrayNode",
+    "id": "DatatypeArrayNode",
+    "description": "Data type \"ArrayNode\" describes a data set of type Node , with the difference that the value for \"value\" is an array of numbers . Examples: {'value' : [15, 30, 50], 'unit' : CEL, 'minValue' : 3, 'maxValue' : 20} {'value' : [200, 10, 4], 'unit' : FAH}",
+    "examples": [
+      "{'value' : [15, 30, 50], 'unit' : CEL, 'minValue' : 3, 'maxValue' : 20}",
+      "{'value' : [200, 10, 4], 'unit' : FAH}"
+    ]
+  },
+  "DatatypeAutoSize": {
+    "name": "AutoSize",
+    "id": "DatatypeAutoSize",
+    "description": "Data type AutoSize expects the entry of a UInteger value or the string \"auto\". AutoSize is used as a data type for adjusting the height and width of a widget or its components. Specification in % is also possible; in that case, the specification refers to the height/width of the surrounding element. If \"auto\" is set, then the height and width of the widget adjusts automatically. That means that, depending on the minSize properties set (minHeight, maxHeight, minWidth, maxHeight), the widget shrinks or enlarges and can thus adapt to, for example, the text length of the widget. For additional information, see: Behavior of \"width\" and \"height\" with autoSize or percent (%) Examples: 100 35 50% auto",
+    "examples": [
+      "100",
+      "35",
+      "50%",
+      "auto"
+    ]
+  },
+  "DatatypeBoolean": {
+    "name": "Boolean",
+    "id": "DatatypeBoolean",
+    "description": "Data type Boolean has two possible values: true or false .",
+    "examples": []
+  },
+  "DatatypeBooleanArray1D": {
+    "name": "BooleanArray1D",
+    "id": "DatatypeBooleanArray1D",
+    "description": "One-dimensional array containing data of type Boolean . Examples: [true, true, false, true, false] [false, true]",
+    "examples": [
+      "[true, true, false, true, false]",
+      "[false, true]"
+    ]
+  },
+  "DatatypeBorderStyle": {
+    "name": "BorderStyle",
+    "id": "DatatypeBorderStyle",
+    "description": "Data type BorderStyle defines how the border of the widget should be drawn. Possible values: none (if table cells and borders coincide, value none has the lowest priority; this means that if any other opposing border is set, it will be displayed.) hidden (if table cells and borders coincide, value hidden has the highest priority; this means that if any other opposing border is set, it will not be displayed.) solid dashed dotted double groove ridge inset outset",
+    "examples": [
+      "none (if table cells and borders coincide, value none has the lowest priority; this means that if any other opposing border is set, it will be displayed.)",
+      "hidden (if table cells and borders coincide, value hidden has the highest priority; this means that if any other opposing border is set, it will not be displayed.)",
+      "solid",
+      "dashed",
+      "dotted",
+      "double",
+      "groove",
+      "ridge",
+      "inset",
+      "outset"
+    ]
+  },
+  "DatatypeChartInterpolationType": {
+    "name": "ChartInterpolationType",
+    "id": "DatatypeChartInterpolationType",
+    "description": "The data type specifies which interpolation function should be used. Possible values: linear step-before step-after cardinal monotone",
+    "examples": [
+      "linear",
+      "step-before",
+      "step-after",
+      "cardinal",
+      "monotone"
+    ]
+  },
+  "DatatypeZoomType": {
+    "name": "ChartZoomType",
+    "id": "DatatypeZoomType",
+    "description": "Defines for which axes in a chart zooming functions should be possible. Possible values: none: Zooming functions are not possible. x: Zooming is performed on the x-axis. y: Zooming is performed on the y-axis. xy: Zooming is performed on the x- and y-axis.",
+    "examples": [
+      "none: Zooming functions are not possible.",
+      "x: Zooming is performed on the x-axis.",
+      "y: Zooming is performed on the y-axis.",
+      "xy: Zooming is performed on the x- and y-axis."
+    ]
+  },
+  "DatatypeColor": {
+    "name": "Color",
+    "id": "DatatypeColor",
+    "description": "Data type Color expects the entry of an individual color value. Possible notations are HEX color codes, RGBA color values or value \"transparent\". Examples: Example of HEX: #FF8800 Example of RGBA: rgba(30, 144, 255, 1)",
+    "examples": [
+      "Example of HEX: #FF8800",
+      "Example of RGBA: rgba(30, 144, 255, 1)"
+    ]
+  },
+  "DatatypeColorCollection": {
+    "name": "ColorCollection",
+    "id": "DatatypeColorCollection",
+    "description": "Data type ColorCollection expects the entry of one, two or four color values (see data type Color ). For example, each side of a frame can be displayed in its own color. Depending on the number of values entered, the procedure is as follows: Example using a border: One value (e.g. #FF8800): Each side of the border is displayed in this color. Two values (e.g. #FF8800 #FFFFFF): The upper and lower borders are displayed with #FF8800, the left and right borders with #FFFFFF. Three values (e.g. rgba(255, 204, 102,1) rgba(255, 136, 0,1) rgba(255, 204, 153,1)): The values are applied in the following order: top, right, bottom. For the left side, the second color is applied because, as in the example, for two values, the opposite sides are always displayed in the same colors. Four values (e.g. #FF8800 #FFFFFF #000000 #00B2EE): The values are applied to one side of the border each in the following order: top, right, bottom, left.",
+    "examples": [
+      "One value (e.g. #FF8800): Each side of the border is displayed in this color.",
+      "Two values (e.g. #FF8800 #FFFFFF): The upper and lower borders are displayed with #FF8800, the left and right borders with #FFFFFF.",
+      "Three values (e.g. rgba(255, 204, 102,1) rgba(255, 136, 0,1) rgba(255, 204, 153,1)): The values are applied in the following order: top, right, bottom. For the left side, the second color is applied because, as in the example, for two values, the opposite sides are always displayed in the same colors.",
+      "Four values (e.g. #FF8800 #FFFFFF #000000 #00B2EE): The values are applied to one side of the border each in the following order: top, right, bottom, left."
+    ]
+  },
+  "DatatypeContentCollection": {
+    "name": "ContentCollection",
+    "id": "DatatypeContentCollection",
+    "description": "List of piece of content IDs. Examples: [\"contentId_1\"] [\"contentId_1\", \"contentId_2\"]",
+    "examples": [
+      "[\"contentId_1\"]",
+      "[\"contentId_1\", \"contentId_2\"]"
+    ]
+  },
+  "DatatypeColorList": {
+    "name": "ColorList",
+    "id": "DatatypeColorList",
+    "description": "Data type ColorList contains a list of colors in hexadecimal or RGBA format. Examples: #FFCC66, #FF8800, #FFCC99, #993333 rgba(255, 204, 102,1),rgba(255, 136, 0,1),rgba(255, 204, 153,1),rgba(153, 51, 3,1)",
+    "examples": [
+      "#FFCC66, #FF8800, #FFCC99, #993333",
+      "rgba(255, 204, 102,1),rgba(255, 136, 0,1),rgba(255, 204, 153,1),rgba(153, 51, 3,1)"
+    ]
+  },
+  "DatatypeContentReference": {
+    "name": "ContentReference",
+    "id": "DatatypeContentReference",
+    "description": "This data type must contain a string consisting of a content ID. For additional information, see Piece of content on a page .",
+    "examples": []
+  },
+  "DatatypeDateFormat": {
+    "name": "DateFormat",
+    "id": "DatatypeDateFormat",
+    "description": "Data type \"DateFormat\" allows a string that consists either of \"format strings\" (e.g. \"HH:mm:ss\") or a \"format pattern\" (e.g. \"F\"). Examples: Format String \"HH:mm\" for displaying hours and minutes. Format Pattern \"Y\" for displaying the month name and the full year. For additional information, see Formatting dates and times .",
+    "examples": [
+      "Format String \"HH:mm\" for displaying hours and minutes.",
+      "Format Pattern \"Y\" for displaying the month name and the full year."
+    ]
+  },
+  "DatatypeDateTime": {
+    "name": "DateTime",
+    "id": "DatatypeDateTime",
+    "description": "Data type DateTime expects a value from standard ECMA-262 when entered directly (without a binding). Examples 1970-01-01T00:00:00.000Z 2017-02-11T05:11:03.000Z Data type DateTime expects a value from IEC standard DATE_AND_TIME for an entry via a binding. Examples DT#1970-01-01-00:00:00 DT#2017-02-11-05:11:03",
+    "examples": [
+      "1970-01-01T00:00:00.000Z",
+      "2017-02-11T05:11:03.000Z",
+      "DT#1970-01-01-00:00:00",
+      "DT#2017-02-11-05:11:03"
+    ]
+  },
+  "DatatypeDateTimeArray1D": {
+    "name": "DateTimeArray1D",
+    "id": "DatatypeDateTimeArray1D",
+    "description": "One-dimensional array containing data of type DateTime . Example: [1970-01-01T00:00:00.000Z, 1980-06-08T02:10:23.000Z, 2017-02-11T05:11:03.000Z]",
+    "examples": [
+      "[1970-01-01T00:00:00.000Z, 1980-06-08T02:10:23.000Z, 2017-02-11T05:11:03.000Z]"
+    ]
+  },
+  "DatatypeDialogReference": {
+    "name": "DialogReference",
+    "id": "DatatypeDialogReference",
+    "description": "This data type must contain a string consisting of a dialog box ID. For additional information, see Dialog boxes .",
+    "examples": []
+  },
+  "DatatypeDirectoryPath": {
+    "name": "DirectoryPath",
+    "id": "DatatypeDirectoryPath",
+    "description": "Data type DirectoryPath expects a string consisting of a path to a folder containing images. A use case is property imagePrefix for widget ImageList. Example where the necessary images are located in the media folder for an AS project: Media/",
+    "examples": [
+      "Media/"
+    ]
+  },
+  "DatatypeDouble": {
+    "name": "Double",
+    "id": "DatatypeDouble",
+    "description": "Data type Double makes it possible to enter a floating-point number. Examples: 5.3 -17.8",
+    "examples": [
+      "5.3",
+      "-17.8"
+    ]
+  },
+  "DatatypeAnchor": {
+    "name": "FilePath",
+    "id": "DatatypeAnchor",
+    "description": "Data type FilePath is used to specify a file path. Example \"DISK/Programs\" \"DISK\" is the storage medium specified in the target system configuration.",
+    "examples": [
+      "\"DISK/Programs\" \"DISK\" is the storage medium specified in the target system configuration."
+    ]
+  },
+  "DatatypeFontName": {
+    "name": "FontName",
+    "id": "DatatypeFontName",
+    "description": "This data type must contain a string consisting of the name of a font.",
+    "examples": []
+  },
+  "DatatypeGradient": {
+    "name": "Gradient",
+    "id": "DatatypeGradient",
+    "description": "This data type requires a string in the format of a gradient. Both linear and radial gradients are supported. Examples: linear-gradient(to bottom, #FFFFFF 0%,#FF8800 100%) linear-gradient(to left, #E2E2E2 0%,#DBDBDB 50%,#D1D1D1 51%,#FEFEFE 100%) radial-gradient(red, yellow, green) For additional information, see: Explaining gradients . A gradient can be defined using Gradient Generator .",
+    "examples": [
+      "linear-gradient(to bottom, #FFFFFF 0%,#FF8800 100%)",
+      "linear-gradient(to left, #E2E2E2 0%,#DBDBDB 50%,#D1D1D1 51%,#FEFEFE 100%)",
+      "radial-gradient(red, yellow, green)"
+    ]
+  },
+  "DatatypeGraphicCollection": {
+    "name": "GraphicCollection",
+    "id": "DatatypeGraphicCollection",
+    "description": "This data type allows an array of strings that contain the name and file extension of images. Examples: ['Image_1.png','Image_2.png','Image_3.png'] ['Image_A.gif', 'Image_B.gif']",
+    "examples": [
+      "['Image_1.png','Image_2.png','Image_3.png']",
+      "['Image_A.gif', 'Image_B.gif']"
+    ]
+  },
+  "DatatypeImagePath": {
+    "name": "ImagePath",
+    "id": "DatatypeImagePath",
+    "description": "This data type requires the specification of a string consisting of a relative path to an image that should be added to a widget. Examples: Media/Arrow.png Media/CompanyLogo.svg",
+    "examples": [
+      "Media/Arrow.png",
+      "Media/CompanyLogo.svg"
+    ]
+  },
+  "DatatypeImageSize": {
+    "name": "ImageSize",
+    "id": "DatatypeImageSize",
+    "description": "Defines the size of an image in a widget. At \"0\", the original size of the image is displayed in the widget. The width or height can be specified in pixels or as a percentage. Examples: 100 50% 0 (\"original size\") For additional information about creating and using SVG graphics in the context of mapp View, see here .",
+    "examples": [
+      "100",
+      "50%",
+      "0 (\"original size\")"
+    ]
+  },
+  "DatatypeInteger": {
+    "name": "Integer",
+    "id": "DatatypeInteger",
+    "description": "Data type Integer makes it possible to enter an integer value. Examples: 5 -14",
+    "examples": [
+      "5",
+      "-14"
+    ]
+  },
+  "DatatypeIntegerList": {
+    "name": "IntegerList",
+    "id": "DatatypeIntegerList",
+    "description": "This data type permits a list of integer values separated by commas. Examples: 3, 15, 6, 28 1, 2, 5, 9, 14",
+    "examples": [
+      "3, 15, 6, 28",
+      "1, 2, 5, 9, 14"
+    ]
+  },
+  "DatatypeItemCollection": {
+    "name": "ItemCollection",
+    "id": "DatatypeItemCollection",
+    "description": "Data type \"ItemCollection\" expects an array of objects that are composed of two \"Key / Value\" pairs. A use case is property dataProvider for widget DropDownBox. The first pair here has key \"value\", and the second pair has key \"text\". Data can only be entered in the form of a string, i.e. numbers are also specified as strings. Example of an object: {'value':'a', 'text':'Monday'} Examples of ItemCollections with two objects each: [{'value':'a', 'text':'Monday'}, {'value':'b', 'text':'Tuesday'}] [{'value':'number_1', 'text':'high'}, {'value':'number_2', 'text':'low'}] [{'value':'text_1', 'text':'$IAT/testText1'}, {'value':'text_2', 'text':'$IAT/testText2'}] If a text key is configured via static dataProvider in the property, $ must be included. [{'value':'text_1', 'text':'$$IAT/testText1'}, {'value':'text_2', 'text':'$$IAT/testText2'}] If a text key is received from a binding, $$ must be included. [{'value':'4','text':'Member1'},{'value':'2','text':'Member2'}] If an ItemCollection should be specified as an array via a binding, each index of the array must contain an object:",
+    "examples": [
+      "{'value':'a', 'text':'Monday'}",
+      "[{'value':'a', 'text':'Monday'}, {'value':'b', 'text':'Tuesday'}]",
+      "[{'value':'number_1', 'text':'high'}, {'value':'number_2', 'text':'low'}]",
+      "[{'value':'text_1', 'text':'$IAT/testText1'}, {'value':'text_2', 'text':'$IAT/testText2'}] If a text key is configured via static dataProvider in the property, $ must be included.",
+      "[{'value':'text_1', 'text':'$$IAT/testText1'}, {'value':'text_2', 'text':'$$IAT/testText2'}] If a text key is received from a binding, $$ must be included.",
+      "[{'value':'4','text':'Member1'},{'value':'2','text':'Member2'}]"
+    ]
+  },
+  "DatatypeLayoutReference": {
+    "name": "LayoutReference",
+    "id": "DatatypeLayoutReference",
+    "description": "This data type must contain a string consisting of a layout ID. For additional information, see Layouts and areas .",
+    "examples": []
+  },
+  "DatatypeMargin": {
+    "name": "Margin",
+    "id": "DatatypeMargin",
+    "description": "Meaning of \"margin\": Defines the offset of the outer border of the widget from the actual set position of the widget. For additional information, see here . Data type Margin expects the entry of one, two or four pixel values (see data type PixelVal ). This allows each side of a widget to have its own margin value, for example. Depending on the number of values entered, the procedure is as follows: Example using a button: One value (e.g. 2px): Each side of the button has this margin value. Two values (e.g. 4px 5px): The top and bottom sides of the button have the margin value 4px, and the left and right sides have the margin value 5px. Three values (e.g. 2px 4px 6px): The values are applied to the following sides of the button in the following order: top, right and left, bottom. Four values (e.g. 2px 4px 6px 0px): The values are applied to each side of the button in the following order: top, right, bottom, left.",
+    "examples": [
+      "One value (e.g. 2px): Each side of the button has this margin value.",
+      "Two values (e.g. 4px 5px): The top and bottom sides of the button have the margin value 4px, and the left and right sides have the margin value 5px.",
+      "Three values (e.g. 2px 4px 6px): The values are applied to the following sides of the button in the following order: top, right and left, bottom.",
+      "Four values (e.g. 2px 4px 6px 0px): The values are applied to each side of the button in the following order: top, right, bottom, left."
+    ]
+  },
+  "DatatypeMeasurementSystemFormat": {
+    "name": "MeasurementSystemFormat",
+    "id": "DatatypeMeasurementSystemFormat",
+    "description": "The user can use the systems of units (MeasurementSystem) \"metric\", \"imperial\" and \"imperial-us\" in Automation Studio.x. Data type MeasurementSystemFormat expects a string containing a number format for each of these systems of units. The String begins with an opening curly bracket and ends with a closing curly bracket. The content they contain consists of Key/Value pairs. Keys are the names of the systems of units; values are of data type NumberFormat and themselves contain one or more Key/Value pairs. Possible keys for the system of units: metric imperial imperial-us Example: {'metric':{ 'decimalPlaces': 0, 'minimumIntegerDigits':1 }, 'imperial':{ 'decimalPlaces': 0 }, 'imperial-us':{ 'decimalPlaces': 2 }} Note: MeasurementSystemFormat must be specified for each system of units. For additional information, see System of units .",
+    "examples": [
+      "metric",
+      "imperial",
+      "imperial-us",
+      "{'metric':{ 'decimalPlaces': 0, 'minimumIntegerDigits':1 }, 'imperial':{ 'decimalPlaces': 0 }, 'imperial-us':{ 'decimalPlaces': 2 }}"
+    ]
+  },
+  "DatatypeMeasurementSystemUnit": {
+    "name": "MeasurementSystemUnit",
+    "id": "DatatypeMeasurementSystemUnit",
+    "description": "The user can use the systems of units (MeasurementSystem) \"metric\", \"imperial\" and \"imperial-us\" in Automation Studio.x. Data type MeasurementSystemUnit expects a string containing a unit code for each of these unit systems. The String begins with an opening curly bracket and ends with a closing curly bracket. The content they contain consists of Key/Value pairs. Keys are the names of the systems of units, values are of data type UnitCode . Possible keys for the system of units: metric imperial imperial-us Example: Using standard unit namespace \"http://www.opcfoundation.org/UA/units/un/cefact\" {'metric': 'GRM','imperial': 'ONZ','imperial-us': 'ONZ'} For additional information, see System of units . Example: Using user-defined namespace \"myNamespace\" {'metric':'myNamespace|EU1','imperial':'myNamespace|EU1','imperial-us':'myNamespace|EU1'} For additional information, see User-defined units . Example: Using unit conversion with formula {'metric':'MTQ#formula','imperial':'MTQ#formula','imperial-us':'MTQ#formula'} For additional information, see Unit conversion with formula . Note: MeasurementSystemUnit must be specified for each system of units.",
+    "examples": [
+      "metric",
+      "imperial",
+      "imperial-us",
+      "{'metric': 'GRM','imperial': 'ONZ','imperial-us': 'ONZ'} For additional information, see System of units .",
+      "{'metric':'myNamespace|EU1','imperial':'myNamespace|EU1','imperial-us':'myNamespace|EU1'} For additional information, see User-defined units .",
+      "{'metric':'MTQ#formula','imperial':'MTQ#formula','imperial-us':'MTQ#formula'} For additional information, see Unit conversion with formula ."
+    ]
+  },
+  "DatatypeMpComIdentReference": {
+    "name": "MpComIdentReference",
+    "id": "DatatypeMpComIdentReference",
+    "description": "This data type is used to establish a connection to the mapp Motion component. A use case is property mpLink of widget MotionPad, which is used to establish a connection to the correct axis group.",
+    "examples": []
+  },
+  "DatatypeMpComIdentType": {
+    "name": "MpComIdentType",
+    "id": "DatatypeMpComIdentType",
+    "description": "This data type is used to establish a connection to a mapp component. A use case is property mpLink of widget AlarmList, which is used to establish a connection to mapp component MpAlarmXCore.",
+    "examples": []
+  },
+  "DatatypeNavigationReference": {
+    "name": "NavigationReference",
+    "id": "DatatypeNavigationReference",
+    "description": "This data type must contain a string consisting of a navigation object ID. For additional information, see Navigation .",
+    "examples": []
+  },
+  "DatatypeNode": {
+    "name": "Node",
+    "id": "DatatypeNode",
+    "description": "Data type Node is used for OPC UA node binding and expects an object in string notation. The string is surrounded by curly brackets; the content is composed of two to five Key/Value pairs. Optional Key/Value pairs: id: Value of data type String . minValue: Value of data type Number . maxValue: Value of data type Number . Required Key/Value pairs: value: Value of data type Number . unit: Value of data type UnitCode . Examples: {'value' : 15, 'unit' : CEL, 'minValue' : 3, 'maxValue' : 20} {'value' : 200, 'unit' : FAH}",
+    "examples": [
+      "id: Value of data type String .",
+      "minValue: Value of data type Number .",
+      "maxValue: Value of data type Number .",
+      "value: Value of data type Number .",
+      "unit: Value of data type UnitCode .",
+      "{'value' : 15, 'unit' : CEL, 'minValue' : 3, 'maxValue' : 20}",
+      "{'value' : 200, 'unit' : FAH}"
+    ]
+  },
+  "DatatypeNumber": {
+    "name": "Number",
+    "id": "DatatypeNumber",
+    "description": "Data type Number permits an integer value or a floating-point value. Examples: 5 6.3 -17.8 It is possible, for example, to connect IEC data types Real or Integer .",
+    "examples": [
+      "5",
+      "6.3",
+      "-17.8"
+    ]
+  },
+  "DatatypeNumberArray1D": {
+    "name": "NumberArray1D",
+    "id": "DatatypeNumberArray1D",
+    "description": "One-dimensional array containing data of type Number . Examples: [5, -6.3, 14, 2] [10, 30, -150, 9] It is possible, for example, to connect IEC data types Real or Integer . How to use this data type in a widget action is explained here: Method arguments .",
+    "examples": [
+      "[5, -6.3, 14, 2]",
+      "[10, 30, -150, 9]"
+    ]
+  },
+  "DatatypeNumberFormat": {
+    "name": "NumberFormat",
+    "id": "DatatypeNumberFormat",
+    "description": "Data type NumberFormat describes a format for the representation of numerical values. For this, an object in string notation is expected. The object is opened and closed with a curly bracket; the content is composed of Key/Value pairs. Possible keys: decimalPlaces: Describes the number of decimal places to be represented. minimumIntegerDigits: Describes the minimum number of digits before the decimal places (i.e. digits before the decimal point). Specification of this key is optional. maximumIntegerDigits: Describes the maximum number of digits before the decimal places (i.e. digits before the decimal point). Specification of this key is optional. Possible values: For key \"decimalPlaces\", a value between ≥0 and ≤20 is possible. For key \"minimumIntegerDigits\", a value ≥1 is possible. For key \"maximumIntegerDigits\", a value ≥1 is possible. If this limit is exceeded at runtime, the display changes to the exponential display. Examples: { 'decimalPlaces':3} { 'decimalPlaces':2, 'minimumIntegerDigits':2 } { 'decimalPlaces':4, 'minimumIntegerDigits':1, 'maximumIntegerDigits':6}",
+    "examples": [
+      "decimalPlaces: Describes the number of decimal places to be represented.",
+      "minimumIntegerDigits: Describes the minimum number of digits before the decimal places (i.e. digits before the decimal point). Specification of this key is optional.",
+      "maximumIntegerDigits: Describes the maximum number of digits before the decimal places (i.e. digits before the decimal point). Specification of this key is optional.",
+      "For key \"decimalPlaces\", a value between ≥0 and ≤20 is possible.",
+      "For key \"minimumIntegerDigits\", a value ≥1 is possible.",
+      "For key \"maximumIntegerDigits\", a value ≥1 is possible. If this limit is exceeded at runtime, the display changes to the exponential display.",
+      "{ 'decimalPlaces':3}",
+      "{ 'decimalPlaces':2, 'minimumIntegerDigits':2 }",
+      "{ 'decimalPlaces':4, 'minimumIntegerDigits':1, 'maximumIntegerDigits':6}"
+    ]
+  },
+  "DatatypeOpacity": {
+    "name": "Opacity",
+    "id": "DatatypeOpacity",
+    "description": "Meaning of \"opacity\": Defines the transparency of the widget. The smaller the value, the more transparent the widget is displayed. Data type Opacity expects a percentage between 0% and 100% (via the properties of the Content Editor). A value between 0 and 1 must be used In the text editor (XML); this is automatically converted to the corresponding percentage. Here it is important to ensure that a decimal number is specified with a period as the delimiter and not a comma. Examples: 100% = 1 = The element to be displayed is not transparent. 80% = 0.8 = The element to be displayed is 20% transparent. 0% = 0 = The element to be displayed is completely transparent and thus not visible.",
+    "examples": [
+      "100% = 1 = The element to be displayed is not transparent.",
+      "80% = 0.8 = The element to be displayed is 20% transparent.",
+      "0% = 0 = The element to be displayed is completely transparent and thus not visible."
+    ]
+  },
+  "DatatypePadding": {
+    "name": "Padding",
+    "id": "DatatypePadding",
+    "description": "Meaning of \"padding\": Defines the distance of the outer border of the widget from its content. For additional information, see here . Data type Padding expects the entry of one, two or four pixel values (see data type PixelVal ). This allows each side of a widget to have its own padding value, for example. Depending on the number of values entered, the procedure is as follows: Example using a button: One value (e.g. 2px): Each side of the button has this padding value. Two values (e.g. 4px 5px): The top and bottom sides of the button have the padding value 4px, and the left and right sides have the padding value 5px. Three values (e.g. 2px 4px 6px): The values are applied to the following sides of the button in the following order: top, right and left, bottom. Four values (e.g. 2px 4px 6px 0px): The values are applied to each side of the button in the following order: top, right, bottom, left.",
+    "examples": [
+      "One value (e.g. 2px): Each side of the button has this padding value.",
+      "Two values (e.g. 4px 5px): The top and bottom sides of the button have the padding value 4px, and the left and right sides have the padding value 5px.",
+      "Three values (e.g. 2px 4px 6px): The values are applied to the following sides of the button in the following order: top, right and left, bottom.",
+      "Four values (e.g. 2px 4px 6px 0px): The values are applied to each side of the button in the following order: top, right, bottom, left."
+    ]
+  },
+  "DatatypePageReference": {
+    "name": "PageReference",
+    "id": "DatatypePageReference",
+    "description": "This data type must contain a string consisting of a page ID. For additional information, see Styling a page .",
+    "examples": []
+  },
+  "DatatypePixelVal": {
+    "name": "PixelVal",
+    "id": "DatatypePixelVal",
+    "description": "Data type PixelVal expects the entry of a single pixel value. The graphical editor permits the specification of values without a unit, while values must always be specified with the unit \"px\" when using the XML text editor. Examples: 2px 10px",
+    "examples": [
+      "2px",
+      "10px"
+    ]
+  },
+  "DatatypePixelValCollection": {
+    "name": "PixelValCollection",
+    "id": "DatatypePixelValCollection",
+    "description": "Data type PixelValCollection expects the entry of one, two or four pixel values (see data type PixelVal ). For example, each side of a frame can be displayed in its own thickness. Depending on the number of values entered, the procedure is as follows: Example using a border: One value (e.g. 2px): Each side of the border is displayed in this thickness. Two values (e.g. 4px 5px): The upper and lower borders are displayed with 4px. The left and right borders are displayed with 5px. Four values (e.g. 2px 4px 6px 0px): The values are applied to each side of the border in the following order: top, right, bottom, left. If property cornerRadius is modified, for example, the corners are modified in the following order: top left, top right, bottom right, bottom left.",
+    "examples": [
+      "One value (e.g. 2px): Each side of the border is displayed in this thickness.",
+      "Two values (e.g. 4px 5px): The upper and lower borders are displayed with 4px. The left and right borders are displayed with 5px.",
+      "Four values (e.g. 2px 4px 6px 0px): The values are applied to each side of the border in the following order: top, right, bottom, left. If property cornerRadius is modified, for example, the corners are modified in the following order: top left, top right, bottom right, bottom left."
+    ]
+  },
+  "DatatypePropertyCollectionReference": {
+    "name": "PropertyCollectionReference",
+    "id": "DatatypePropertyCollectionReference",
+    "description": "This data type must contain a string consisting of a collection ID.",
+    "examples": []
+  },
+  "DatatypeRegEx": {
+    "name": "RegEx",
+    "id": "DatatypeRegEx",
+    "description": "Data type RegEx expects a string containing regular expressions. Regular expressions check the syntax of certain individual values or individual character entries and only permit values or entries that they classify as valid. ^ is the beginning of the string. $ is the end of the string. Example: ^[0-9]+$ limits the entry to numbers. ^[a-zA-Z0-9 _-]+$ limits entries to the letters a-z, A-Z, the numbers 0-9 and the underscore(_), space and minus(-) characters. ^[\\w -]+$ limits entries to a-z, A-Z, 0-9 - \"+\" at least once. Character classes: . Any character except \\n [xyz] Finds the characters that are part of this sequence [^xyz] Any character NOT contained in the specified characters or strings \\s Whitespace, i.e. spaces, breaks, tabs and typographic special spaces (abbreviation for [\\f\\n\\r\\t\\v\\u00A0\\u2028\\u2029]) \\S No whitespace (abbreviation for [^\\f\\n\\r\\t\\v\\u00A0\\u2028\\u2029]) \\d Decimal numeric characters (abbreviation for [0-9]) \\D No decimal numeric characters (abbreviation for [^0-9]) or [^\\d]) \\w Alphanumeric characters and underscore (abbreviation for [a-zA-Z0-9_]) \\W No alphanumeric characters and underscore (abbreviation for [^a-zA-Z0-9_]) Quantifier: + The preceding element occurs at least once . * The preceding element does not occur or occurs any number of times . ? The preceding element does not occur or occurs exactly once . For additional examples and information, see here: Regular expressions . The RegEx string can be checked on this page for verification: RegEx verification .",
+    "examples": [
+      "^[0-9]+$ limits the entry to numbers.",
+      "^[a-zA-Z0-9 _-]+$ limits entries to the letters a-z, A-Z, the numbers 0-9 and the underscore(_), space and minus(-) characters.",
+      "^[\\w -]+$ limits entries to a-z, A-Z, 0-9 - \"+\" at least once."
+    ]
+  },
+  "Datatype.": {
+    "name": ".",
+    "id": "Datatype.",
+    "description": "Any character except \\n",
+    "examples": []
+  },
+  "Datatype[xyz]": {
+    "name": "[xyz]",
+    "id": "Datatype[xyz]",
+    "description": "Finds the characters that are part of this sequence",
+    "examples": []
+  },
+  "Datatype[^xyz]": {
+    "name": "[^xyz]",
+    "id": "Datatype[^xyz]",
+    "description": "Any character NOT contained in the specified characters or strings",
+    "examples": []
+  },
+  "Datatype\\s": {
+    "name": "\\s",
+    "id": "Datatype\\s",
+    "description": "Whitespace, i.e. spaces, breaks, tabs and typographic special spaces (abbreviation for [\\f\\n\\r\\t\\v\\u00A0\\u2028\\u2029])",
+    "examples": []
+  },
+  "Datatype\\S": {
+    "name": "\\S",
+    "id": "Datatype\\S",
+    "description": "No whitespace (abbreviation for [^\\f\\n\\r\\t\\v\\u00A0\\u2028\\u2029])",
+    "examples": []
+  },
+  "Datatype\\d": {
+    "name": "\\d",
+    "id": "Datatype\\d",
+    "description": "Decimal numeric characters (abbreviation for [0-9])",
+    "examples": []
+  },
+  "Datatype\\D": {
+    "name": "\\D",
+    "id": "Datatype\\D",
+    "description": "No decimal numeric characters (abbreviation for [^0-9]) or [^\\d])",
+    "examples": []
+  },
+  "Datatype\\w": {
+    "name": "\\w",
+    "id": "Datatype\\w",
+    "description": "Alphanumeric characters and underscore (abbreviation for [a-zA-Z0-9_])",
+    "examples": []
+  },
+  "Datatype\\W": {
+    "name": "\\W",
+    "id": "Datatype\\W",
+    "description": "No alphanumeric characters and underscore (abbreviation for [^a-zA-Z0-9_])",
+    "examples": []
+  },
+  "Datatype+": {
+    "name": "+",
+    "id": "Datatype+",
+    "description": "The preceding element occurs at least once .",
+    "examples": []
+  },
+  "Datatype*": {
+    "name": "*",
+    "id": "Datatype*",
+    "description": "The preceding element does not occur or occurs any number of times .",
+    "examples": []
+  },
+  "Datatype?": {
+    "name": "?",
+    "id": "Datatype?",
+    "description": "The preceding element does not occur or occurs exactly once .",
+    "examples": []
+  },
+  "DatatypeRoleCollection": {
+    "name": "RoleCollection",
+    "id": "DatatypeRoleCollection",
+    "description": "Data type RoleCollection expects an array of role names. This data type is used, for example, for widget properties \"permissionView\" and \"permissionOperate\". Examples: [\"Role_1\", \"Role_2\"] [\"Administrator\", \"User\", \"Support\"] For additional information, see: Roles and rights",
+    "examples": [
+      "[\"Role_1\", \"Role_2\"]",
+      "[\"Administrator\", \"User\", \"Support\"]"
+    ]
+  },
+  "DatatypeRotation": {
+    "name": "Rotation",
+    "id": "DatatypeRotation",
+    "description": "Meaning of \"rotation\": Defines the inclination of the widget e.g. value 90deg changes the inclination of the widget by 90 degrees clockwise. Data type \"Rotation\" expects an integer value with string \"deg\" added without spaces. The value specifies by how many degrees the element is rotated around its center. Examples. 50deg = rotation by 50 degrees clockwise. -30deg = rotation by 30 degrees counterclockwise.",
+    "examples": [
+      "50deg = rotation by 50 degrees clockwise.",
+      "-30deg = rotation by 30 degrees counterclockwise."
+    ]
+  },
+  "DatatypeStepItemStyleReferenceCollection": {
+    "name": "StepItemStyleReferenceCollection",
+    "id": "DatatypeStepItemStyleReferenceCollection",
+    "description": "Contains an array of objects containing the group and the style to be used. The group must be defined in the MpSequenceCore configuration . The style must exist in a .style file. For additional information, see Designing widget SequencerStepItem . Example: {'group':'Basic','style':'StepItem_Blue'},{'group':'Control;Clamp','style':'StepItem_Green'}]",
+    "examples": [
+      "{'group':'Basic','style':'StepItem_Blue'},{'group':'Control;Clamp','style':'StepItem_Green'}]"
+    ]
+  },
+  "DatatypeShadow": {
+    "name": "Shadow",
+    "id": "DatatypeShadow",
+    "description": "Meaning of \"shadow\": Defines the shadow of the widget. Data type Shadow expects the entry of two, three or four pixel values (see data type PixelVal ) followed by a color value (see data type Color ). The values must be separated from each other by a space character. Meaning of the values: 1st value (required): Horizontal shadow as PixelVal . 2nd value (required): Vertical shadow as PixelVal . 3rd value (optional): Opacity of the shadow as PixelVal . 4th value (optional): Scatter of the shadow as PixelVal . 5th value (required): Color of the shadow as Color . Note: The unit \"px\" must always be specified here. Examples: 10px 2px 5px 5px #FF8800 20px 15px 3px rgba(100, 215, 30, 1) 3px 12px #FF0000",
+    "examples": [
+      "1st value (required): Horizontal shadow as PixelVal .",
+      "2nd value (required): Vertical shadow as PixelVal .",
+      "3rd value (optional): Opacity of the shadow as PixelVal .",
+      "4th value (optional): Scatter of the shadow as PixelVal .",
+      "5th value (required): Color of the shadow as Color .",
+      "10px 2px 5px 5px #FF8800",
+      "20px 15px 3px rgba(100, 215, 30, 1)",
+      "3px 12px #FF0000"
+    ]
+  },
+  "DatatypeSize": {
+    "name": "Size",
+    "id": "DatatypeSize",
+    "description": "Data type Size expects the entry of a UInteger value. Size is used as a data type for adjusting the height and width of a widget or its components. Specification in % is also possible; in that case, the specification refers to the height/width of the surrounding element. Examples: 100 35 50%",
+    "examples": [
+      "100",
+      "35",
+      "50%"
+    ]
+  },
+  "DatatypeStrictSignedPixelVal": {
+    "name": "StrictSignedPixelVal",
+    "id": "DatatypeStrictSignedPixelVal",
+    "description": "Data type StrictSignedPixelVal expects the entry of a single pixel value. A negative pixel value can also be used. This data type is used for function Focus, for example. Examples: 2px -3px",
+    "examples": [
+      "2px",
+      "-3px"
+    ]
+  },
+  "DatatypeString": {
+    "name": "String",
+    "id": "DatatypeString",
+    "description": "Data type String makes it possible to enter a character string. The length of the character string is variable. If a string is entered via a variable of an application, the maximum length of the string is defined by the declaration of this variable (e.g. 80 characters). Examples: \"Widget\" \"Automation Studio 4\" \"mappView_v1.x\"",
+    "examples": [
+      "\"Widget\"",
+      "\"Automation Studio 4\"",
+      "\"mappView_v1.x\""
+    ]
+  },
+  "DatatypeStringArray1D": {
+    "name": "StringArray1D",
+    "id": "DatatypeStringArray1D",
+    "description": "A one-dimensional array that contains data of IEC data type String or WString . Examples: [\"Widget\", \"Automation Studio 4\", \"mappView_v1.x\"] [\"Button\", \"CheckBox\", \"Image\", \"Timeline\"]",
+    "examples": [
+      "[\"Widget\", \"Automation Studio 4\", \"mappView_v1.x\"]",
+      "[\"Button\", \"CheckBox\", \"Image\", \"Timeline\"]"
+    ]
+  },
+  "DatatypeStringList": {
+    "name": "StringList",
+    "id": "DatatypeStringList",
+    "description": "Data type StringList allows a list of strings to be specified and separated from one another by a comma. Examples \"A\", \"B\", \"C\" \"Start\", \"Stop\"",
+    "examples": [
+      "\"A\", \"B\", \"C\"",
+      "\"Start\", \"Stop\""
+    ]
+  },
+  "DatatypeStyleReference": {
+    "name": "StyleReference",
+    "id": "DatatypeStyleReference",
+    "description": "This data type must contain a string consisting of a style ID. For additional information, see Themes and styles .",
+    "examples": []
+  },
+  "DatatypeThemeReference": {
+    "name": "ThemeReference",
+    "id": "DatatypeThemeReference",
+    "description": "This data type must contain a string consisting of a theme ID. For additional information, see Themes and styles .",
+    "examples": []
+  },
+  "DatatypeTime": {
+    "name": "Time",
+    "id": "DatatypeTime",
+    "description": "Data type Time expects a value of IEC data type \"TIME\" or \"TIME_OF_DAY\". The time can be specified in milliseconds.",
+    "examples": []
+  },
+  "DatatypeUInteger": {
+    "name": "UInteger",
+    "id": "DatatypeUInteger",
+    "description": "Data type UInteger makes it possible to enter a positive integer value. Examples: 5 214",
+    "examples": [
+      "5",
+      "214"
+    ]
+  },
+  "DatatypeUnitCode": {
+    "name": "UnitCode",
+    "id": "DatatypeUnitCode",
+    "description": "This data type allows a string in the form of a CEFACT common code to be used as a unit. Unit codes are used in data type MeasurementSystemUnit . Examples: CMT (for centimeter) MTR (for meter) KGM (for kilogram) CEL (for degrees Celsius) For additional information, see: Units and limits",
+    "examples": [
+      "CMT (for centimeter)",
+      "MTR (for meter)",
+      "KGM (for kilogram)",
+      "CEL (for degrees Celsius)"
+    ]
+  },
+  "DatatypeUNumber": {
+    "name": "UNumber",
+    "id": "DatatypeUNumber",
+    "description": "Data type UNumber permits a positive integer value or a positive floating-point value. Examples: 5 214.3 It is possible, for example, to connect IEC data types Real or UInteger .",
+    "examples": [
+      "5",
+      "214.3"
+    ]
+  },
+  "DatatypeWidgetReference": {
+    "name": "WidgetReference",
+    "id": "DatatypeWidgetReference",
+    "description": "This data type must contain a string consisting of a widget ID.",
+    "examples": []
+  },
+  "DatatypeWritingMode": {
+    "name": "WritingMode",
+    "id": "DatatypeWritingMode",
+    "description": "Data type WritingMode determines the direction in which text is written. Possible values: horizontal vertical",
+    "examples": [
+      "horizontal",
+      "vertical"
+    ]
+  }
+}

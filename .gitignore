@@ -1,0 +1,40 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging and test output
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+
+# Editors and operating systems
+.idea/
+.vscode/
+.cursor/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Keep the generated knowledge JSON files under version control: they are
+# runtime assets consumed directly by the MCP server.

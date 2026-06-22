@@ -1,0 +1,507 @@
+{
+  "EnumAlarmListType": {
+    "name": "AlarmListType",
+    "id": "EnumAlarmListType",
+    "description": "This data type can be used in widget AlarmLine, widget AlarmList and widget AlarmHistory to define which alarm information can be displayed in a column. Possible values: instanceID: Instance ID of the alarm message: Alarm message name: Name of the alarm code: Code of the alarm scope: Group of the alarm severity: Severity of the alarm state: State of the alarm (available only in widget AlarmList and widget AlarmLine) timestamp: Timestamp of the alarm additionalInformation1: First additional information additionalInformation2: Second additional information category: Category the alarm belongs to new state: New state of the alarm (only available in widget AlarmHistory) old state: Previous (old) state of the alarm (only available in widget AlarmHistory):",
+    "values": [
+      "instanceID: Instance ID of the alarm",
+      "message: Alarm message",
+      "name: Name of the alarm",
+      "code: Code of the alarm",
+      "scope: Group of the alarm",
+      "severity: Severity of the alarm",
+      "state: State of the alarm (available only in widget AlarmList and widget AlarmLine)",
+      "timestamp: Timestamp of the alarm",
+      "additionalInformation1: First additional information",
+      "additionalInformation2: Second additional information",
+      "category: Category the alarm belongs to",
+      "new state: New state of the alarm (only available in widget AlarmHistory)",
+      "old state: Previous (old) state of the alarm (only available in widget AlarmHistory):"
+    ]
+  },
+  "EnumAuditEventTypes": {
+    "name": "AuditEventTypes",
+    "id": "EnumAuditEventTypes",
+    "description": "This data type can be used to define which audit events should be selected. For which events are available and a detailed description of the individual events and their event ID, see here .",
+    "values": []
+  },
+  "EnumAuditEventTypesTo": {
+    "name": "AuditEventTypesTo",
+    "id": "EnumAuditEventTypesTo",
+    "description": "This data type can be used to define up to which audit event a desired style should be applied. For which events are available and a detailed description of the individual events and their event ID, see here . If no range of events is required, the value \"---\" must be selected.",
+    "values": []
+  },
+  "EnumAuditListType": {
+    "name": "AuditListType",
+    "id": "EnumAuditListType",
+    "description": "This data type can be used to define which audit information can be displayed in a column. Possible values: id: ID of the entry operator name: Name of the operator who triggered the entry text: Entry text timestamp: Timestamp of the entry type: Entry type new: New entry value old: Old entry value",
+    "values": [
+      "id: ID of the entry",
+      "operator name: Name of the operator who triggered the entry",
+      "text: Entry text",
+      "timestamp: Timestamp of the entry",
+      "type: Entry type",
+      "new: New entry value",
+      "old: Old entry value"
+    ]
+  },
+  "EnumAuditViewerType": {
+    "name": "AuditViewerType",
+    "id": "EnumAuditViewerType",
+    "description": "This data type can be used to define which audit information can be displayed in a column. Possible values: id: ID of the entry operator name: Name of the operator who triggered the entry text: Entry text timestamp: Timestamp of the entry type: Entry type new: New entry value old: Old entry value",
+    "values": [
+      "id: ID of the entry",
+      "operator name: Name of the operator who triggered the entry",
+      "text: Entry text",
+      "timestamp: Timestamp of the entry",
+      "type: Entry type",
+      "new: New entry value",
+      "old: Old entry value"
+    ]
+  },
+  "EnumBackgroundPosition": {
+    "name": "BackgroundPosition",
+    "id": "EnumBackgroundPosition",
+    "description": "BackgroundPosition is used to specify the orientation of a background image. A combination of a value for the x-direction and a value for the y-direction should be specified. Possible combinations: \"left bottom\" \"left center\" \"left top\" \"center bottom\" \"center center\" \"center top\" \"right bottom\" \"right center\" \"right top\"",
+    "values": [
+      "\"left bottom\"",
+      "\"left center\"",
+      "\"left top\"",
+      "\"center bottom\"",
+      "\"center center\"",
+      "\"center top\"",
+      "\"right bottom\"",
+      "\"right center\"",
+      "\"right top\""
+    ]
+  },
+  "EnumChildPositioning": {
+    "name": "ChildPositioning",
+    "id": "EnumChildPositioning",
+    "description": "ChildPositioning controls the positioning of child widgets placed in container widgets. A use case is property childPositioning for widget ButtonBar. Possible values: \"absolute\": The child widgets will be positioned absolutely (with the values of the left and top property) measured from the top left corner of the container widget. \"relative\": The child widgets will be positioned relative to other child widgets already placed. Child widgets are positioned one after another in the normal page flow (from left to right). If relative positioning is used, a pixel value must be specified for the size of the child widgets.",
+    "values": [
+      "\"absolute\": The child widgets will be positioned absolutely (with the values of the left and top property) measured from the top left corner of the container widget.",
+      "\"relative\": The child widgets will be positioned relative to other child widgets already placed. Child widgets are positioned one after another in the normal page flow (from left to right). If relative positioning is used, a pixel value must be specified for the size of the child widgets."
+    ]
+  },
+  "EnumCropToParent": {
+    "name": "CropToParent",
+    "id": "EnumCropToParent",
+    "description": "CropToParent controls whether a widget is cropped to the boundaries of the surrounding element if those boundaries would otherwise be exceeded. A use case is property cropToParent for widget DropDownBox. Possible values: none: The widget is not cropped. height: The widget is cropped in height. width: The widget is cropped in width. both: The widget is cropped in height and width.",
+    "values": [
+      "none: The widget is not cropped.",
+      "height: The widget is cropped in height.",
+      "width: The widget is cropped in width.",
+      "both: The widget is cropped in height and width."
+    ]
+  },
+  "EnumCrossAlign": {
+    "name": "CrossAlign",
+    "id": "EnumCrossAlign",
+    "description": "CrossAlign controls the complementary alignment of the elements depending on property \"alignment\". A use case is property childCrossAlign for widget FlexLayoutPanel. Possible values: start center end",
+    "values": [
+      "start",
+      "center",
+      "end"
+    ]
+  },
+  "EnumDialogMode": {
+    "name": "DialogMode",
+    "id": "EnumDialogMode",
+    "description": "DialogMode sets the mode for a dialog box window. Possible values: \"modal\": It is not possible to use the rest of the user interface while the dialog box is displayed. \"modeless\": It is still possible to use the rest of the user interface while the dialog box is displayed.",
+    "values": [
+      "\"modal\": It is not possible to use the rest of the user interface while the dialog box is displayed.",
+      "\"modeless\": It is still possible to use the rest of the user interface while the dialog box is displayed."
+    ]
+  },
+  "EnumDirection": {
+    "name": "Direction",
+    "id": "EnumDirection",
+    "description": "Direction determines the way child widgets that are placed in a container widget are arranged. A use case is property alignment for widget ButtonBar. Possible values: \"horizontal\": Child widgets are arranged from left to right (without line break). \"vertical\": Child widgets are arranged from left to right (with line break). Note about line breaks: With \"vertical\", the next child widget to be placed will be inserted to the left in the next line when reaching the right border of the container widget, while with \"horizontal\" it will be appended to the right in the same line. This means that, at runtime, it can only be brought into the visible area by a scrollbar. With \"vertical\", the scrollbar is needed as soon as child widgets are placed outside the lower border of the container widget due to the line breaks.",
+    "values": [
+      "\"horizontal\": Child widgets are arranged from left to right (without line break).",
+      "\"vertical\": Child widgets are arranged from left to right (with line break)."
+    ]
+  },
+  "EnumDropDownDisplaySettings": {
+    "name": "DropDownDisplaySettings",
+    "id": "EnumDropDownDisplaySettings",
+    "description": "DropDownDisplaySettings offers four possibilities for defining the elements of the selector widget to be displayed. It can be specified whether texts and images are displayed on the button and in the list. Possible values: \"default\": Button shows text, list shows text and images. \"image\": Button and list show images only. \"imageAndText\": Button and list show text and images. \"text\": Button and list show text only.",
+    "values": [
+      "\"default\": Button shows text, list shows text and images.",
+      "\"image\": Button and list show images only.",
+      "\"imageAndText\": Button and list show text and images.",
+      "\"text\": Button and list show text only."
+    ]
+  },
+  "EnumErrorCorrectionLevel": {
+    "name": "ErrorCorrectionLevel",
+    "id": "EnumErrorCorrectionLevel",
+    "description": "ErrorCorrectionLevel defines the error correction level of the QR code to be displayed ® . Depending on the operating environment, the user can choose from four error correction levels. Increasing this level improves the error correction capability but also increases the data size of the QR code ® . To select the appropriate error correction level, various factors must be taken into account, e.g. the operating environment and widget size. Possible values: \"low\": For a clean environment (up to 7% damage) \"medium\": For a clean environment (up to 15% damage) \"quartile\": For a polluted environment (up to 25% damage) \"high\": For a polluted environment (up to 30% damage)",
+    "values": [
+      "\"low\": For a clean environment (up to 7% damage)",
+      "\"medium\": For a clean environment (up to 15% damage)",
+      "\"quartile\": For a polluted environment (up to 25% damage)",
+      "\"high\": For a polluted environment (up to 30% damage)"
+    ]
+  },
+  "EnumFloating": {
+    "name": "Floating",
+    "id": "EnumFloating",
+    "description": "Floating defines whether child widgets placed in a container widget are positioned from left to right or from right to left. Applies only to relative positioning. Floating is defined at the container widget. When a container widget border is reached, the next child widget to be placed will be moved to the beginning of the next row (for similar behavior, see Direction with the value \"vertical\". A use case is property float for widget GroupBox. Possible values: \"left\": Child widgets are arranged from left to right. \"right\": Child widgets are arranged from right to left. The line break is applied in both variants.",
+    "values": [
+      "\"left\": Child widgets are arranged from left to right.",
+      "\"right\": Child widgets are arranged from right to left."
+    ]
+  },
+  "EnumGraphType": {
+    "name": "GraphType",
+    "id": "EnumGraphType",
+    "description": "GraphType defines how the individual data points are connected to form a line. A use case is property type for graph widget OnlineChartHDA. Possible values: \"stepLine\": Discreetly highlights value changes at certain points (horizontal and vertical lines only). \"line\": Connects data points with straight lines. \"spline\": Connects data points with smooth curves.",
+    "values": [
+      "\"stepLine\": Discreetly highlights value changes at certain points (horizontal and vertical lines only).",
+      "\"line\": Connects data points with straight lines.",
+      "\"spline\": Connects data points with smooth curves."
+    ]
+  },
+  "EnumHorizontalAlign": {
+    "name": "HorizontalAlign",
+    "id": "EnumHorizontalAlign",
+    "description": "HorizontalAlign is used to define the horizontal alignment of child widgets in container widgets. HorizontalAlign is defined at the child widget. A use case is property axisPosition in widget LineChartYAxis. Possible values: \"left\": The child widget is aligned to the left boundary of the container widget. \"right\": The child widget is aligned to the right boundary of the container widget.",
+    "values": [
+      "\"left\": The child widget is aligned to the left boundary of the container widget.",
+      "\"right\": The child widget is aligned to the right boundary of the container widget."
+    ]
+  },
+  "EnumHorizontalPosition": {
+    "name": "HorizontalPosition",
+    "id": "EnumHorizontalPosition",
+    "description": "HorizontalPosition defines the horizontal alignment of elements (e.g. list entries). A use case is property itemAlign in widget TextPicker. Possible values \"center\": Centered arrangement of elements \"left\": Left-justified arrangement of the elements \"right\": Right-justified arrangement of the elements",
+    "values": [
+      "\"center\": Centered arrangement of elements",
+      "\"left\": Left-justified arrangement of the elements",
+      "\"right\": Right-justified arrangement of the elements"
+    ]
+  },
+  "EnumImageAlign": {
+    "name": "ImageAlign",
+    "id": "EnumImageAlign",
+    "description": "ImageAlign defines the position of an image relative to a text. A use case is property imageAlign in widget CheckBox. Possible values: \"bottom\": The image is positioned below the text. \"left\": The image is positioned to the left of the text. \"right\": The image is positioned to the right of the text. \"top\": The image is positioned above the text. For additional information, see: Specifying images",
+    "values": [
+      "\"bottom\": The image is positioned below the text.",
+      "\"left\": The image is positioned to the left of the text.",
+      "\"right\": The image is positioned to the right of the text.",
+      "\"top\": The image is positioned above the text."
+    ]
+  },
+  "EnumImagePosition": {
+    "name": "ImagePosition",
+    "id": "EnumImagePosition",
+    "description": "ImagePosition defines the position of an image relative to a text. A use case is property imageAlign in widget DropDownBox. Possible values: \"left\": The image is positioned to the left of the text. \"right\": The image is positioned to the right of the text. For additional information, see: Specifying images",
+    "values": [
+      "\"left\": The image is positioned to the left of the text.",
+      "\"right\": The image is positioned to the right of the text."
+    ]
+  },
+  "EnumImageType": {
+    "name": "ImageType",
+    "id": "EnumImageType",
+    "description": "ImageType defines the type of images used in a widget. A use case is property imageSuffix in widget Sequencer. Possible values: \".png\" \".jpg\" \".svg\" \".gif\" \".bmp\" \".tif\" \".webp\"",
+    "values": [
+      "\".png\"",
+      "\".jpg\"",
+      "\".svg\"",
+      "\".gif\"",
+      "\".bmp\"",
+      "\".tif\"",
+      "\".webp\""
+    ]
+  },
+  "EnumLimitViolationPolicy": {
+    "name": "LimitViolationPolicy",
+    "id": "EnumLimitViolationPolicy",
+    "description": "LimitViolationPolicy defines an action that will be executed if a predefined limit is exceeded when entering a numerical value. A use case is property limitViolationPolicy for widget TableItem, which monitors for exceeding the limit set in property maxValue of widget TableItem. Possible values: \"noSubmit\": Exceeding the limit does not trigger any actions. \"noSubmitAndClose\": The NumPad open for entry is closed; the entered value is not transmitted. \"setToLimit\": The entered value is set to the nearest limit. The user can transmit this value by pressing Enter. \"setToLimitAndSubmit\": The entered value is set to the nearest limit and transmitted automatically. The NumPad is closed at this point. \"submitAll\": Any value entered is accepted and submitted.",
+    "values": [
+      "\"noSubmit\": Exceeding the limit does not trigger any actions.",
+      "\"noSubmitAndClose\": The NumPad open for entry is closed; the entered value is not transmitted.",
+      "\"setToLimit\": The entered value is set to the nearest limit. The user can transmit this value by pressing Enter.",
+      "\"setToLimitAndSubmit\": The entered value is set to the nearest limit and transmitted automatically. The NumPad is closed at this point.",
+      "\"submitAll\": Any value entered is accepted and submitted."
+    ]
+  },
+  "EnumLineCap": {
+    "name": "LineCap",
+    "id": "EnumLineCap",
+    "description": "LineCap defines how the ends of a line are displayed. A use case is property lineCap for widget Line. Possible values: \"butt\": The line is ended straight. \"round\": The line is ended by a semicircle. The line is extended by the extension. \"square\": The line is ended by a square. The line is extended by the extension.",
+    "values": [
+      "\"butt\": The line is ended straight.",
+      "\"round\": The line is ended by a semicircle. The line is extended by the extension.",
+      "\"square\": The line is ended by a square. The line is extended by the extension."
+    ]
+  },
+  "EnumMainAlign": {
+    "name": "MainAlign",
+    "id": "EnumMainAlign",
+    "description": "MainAlign controls the alignment of the elements depending on property \"alignment\". A use case is property childMainAlign for widget FlexLayoutPanel. Possible values: start center end",
+    "values": [
+      "start",
+      "center",
+      "end"
+    ]
+  },
+  "EnumMappTableConfigurationType": {
+    "name": "MappTableConfigurationType",
+    "id": "EnumMappTableConfigurationType",
+    "description": "TableWidgetConfigurationType defines the type of a configuration dialog box. A use case is type Argument of action OpenConfiguration of widget AlarmList. Possible values: Filtering: Used if a dialog box should be opened for filtering. Sorting: Used if a dialog box should be opened for sorting. Styling: Used if a dialog box should be opened for styling.",
+    "values": [
+      "Filtering: Used if a dialog box should be opened for filtering.",
+      "Sorting: Used if a dialog box should be opened for sorting.",
+      "Styling: Used if a dialog box should be opened for styling."
+    ]
+  },
+  "EnumMcProgramPhase": {
+    "name": "McProgramPhase",
+    "id": "EnumMcProgramPhase",
+    "description": "McProgramPhase transfers information about the current program phase. The enumerator is used, for example, with widget MotionPad as an event argument. Possible values: 0: The program is not active. (mcPRGPH_INACTIVE) 1: Program is running in simulation mode. (mcPRGPH_SIMULATION_RUN) 2: The program is waiting for the axes to be moved to their starting points. (mcPRGPH_WAIT_FOR_AXES_REPOS) 3: The axes are being positioned at their starting points. (mcPRGPH_AXES_REPOS) 4: The program is waiting for the command to resume execution. (mcPRGPH_WAIT_FOR_REAL_RUN) 5: The program is active. (mcPRGPH_REAL_RUN)",
+    "values": [
+      "0: The program is not active. (mcPRGPH_INACTIVE)",
+      "1: Program is running in simulation mode. (mcPRGPH_SIMULATION_RUN)",
+      "2: The program is waiting for the axes to be moved to their starting points. (mcPRGPH_WAIT_FOR_AXES_REPOS)",
+      "3: The axes are being positioned at their starting points. (mcPRGPH_AXES_REPOS)",
+      "4: The program is waiting for the command to resume execution. (mcPRGPH_WAIT_FOR_REAL_RUN)",
+      "5: The program is active. (mcPRGPH_REAL_RUN)"
+    ]
+  },
+  "EnumMessageBoxIcon": {
+    "name": "MessageBoxIcon",
+    "id": "EnumMessageBoxIcon",
+    "description": "MessageBoxIcon defines the icon that will be displayed in a message box to be displayed. Possible values: \"Asterisk\" \"Error\" \"Exclamation\" \"Hand\" \"Information\" \"None\" \"Question\" \"Stop\" \"Warning\" For additional information, see Message boxes .",
+    "values": [
+      "\"Asterisk\"",
+      "\"Error\"",
+      "\"Exclamation\"",
+      "\"Hand\"",
+      "\"Information\"",
+      "\"None\"",
+      "\"Question\"",
+      "\"Stop\"",
+      "\"Warning\""
+    ]
+  },
+  "EnumMessageBoxType": {
+    "name": "MessageBoxType",
+    "id": "EnumMessageBoxType",
+    "description": "MessageBoxType specifies which buttons are displayed in a MessageBox to be displayed. Possible values: \"AbortRetryIgnore\" Shows buttons for aborting, retrying and ignoring. \"OK\" Shows a button for confirmation. \"OKCancel\" Shows buttons for confirmation and canceling. \"RetryCancel\" Shows buttons for retrying and canceling. \"YesNo\" Shows buttons for Yes and No. \"YesNoCancel\" Shows buttons for Yes, No and Cancel. For additional information, see Message boxes .",
+    "values": [
+      "\"AbortRetryIgnore\" Shows buttons for aborting, retrying and ignoring.",
+      "\"OK\" Shows a button for confirmation.",
+      "\"OKCancel\" Shows buttons for confirmation and canceling.",
+      "\"RetryCancel\" Shows buttons for retrying and canceling.",
+      "\"YesNo\" Shows buttons for Yes and No.",
+      "\"YesNoCancel\" Shows buttons for Yes, No and Cancel."
+    ]
+  },
+  "EnumOrientation": {
+    "name": "Orientation",
+    "id": "EnumOrientation",
+    "description": "Orientation defines the complete orientation of a widget. A use case is property orientation for widget BarChart. Possible values: \"BottomToTop\": Orientation from bottom to top. \"LeftToRight\": Orientation from left to right. \"RightToLeft\": Orientation from right to left. \"TopToBottom\": Orientation from top to bottom.",
+    "values": [
+      "\"BottomToTop\": Orientation from bottom to top.",
+      "\"LeftToRight\": Orientation from left to right.",
+      "\"RightToLeft\": Orientation from right to left.",
+      "\"TopToBottom\": Orientation from top to bottom."
+    ]
+  },
+  "EnumPlcOpenGroupState": {
+    "name": "PlcOpenGroupState",
+    "id": "EnumPlcOpenGroupState",
+    "description": "PlcOpenGroupState transfers information about the status of the axis group. Possible values: 201: The axis group is switched off. (mcGROUP_DISABLED) 220: The axis group is at standstill. (mcGROUP_STANDBY) 212: The axis group is performing referencing. (mcGROUP_HOMING) 230: The axis group is in motion. (mcGROUP_MOVING) 240: Axis group currently stopping or \"Execute\" is still set for \"MC_GroupStop\". (mcGROUP_STOPPING) 250: The axis group is stopped due to an error. (mcGROUP_ERRORSTOP)",
+    "values": [
+      "201: The axis group is switched off. (mcGROUP_DISABLED)",
+      "220: The axis group is at standstill. (mcGROUP_STANDBY)",
+      "212: The axis group is performing referencing. (mcGROUP_HOMING)",
+      "230: The axis group is in motion. (mcGROUP_MOVING)",
+      "240: Axis group currently stopping or \"Execute\" is still set for \"MC_GroupStop\". (mcGROUP_STOPPING)",
+      "250: The axis group is stopped due to an error. (mcGROUP_ERRORSTOP)"
+    ]
+  },
+  "EnumPosition": {
+    "name": "Position",
+    "id": "EnumPosition",
+    "description": "Position defines the position of an element. A use case is property labelPosition for widget ProgressBar. Possible values: \"bottom\" \"center\" \"left\" \"middle\" \"right\" \"top\"",
+    "values": [
+      "\"bottom\"",
+      "\"center\"",
+      "\"left\"",
+      "\"middle\"",
+      "\"right\"",
+      "\"top\""
+    ]
+  },
+  "EnumRangeMode": {
+    "name": "RangeMode",
+    "id": "EnumRangeMode",
+    "description": "RangeMode defines which minimum and maximum values are used for the view. A use case is property rangeMode for y-axis widget OnlineChartHDA. Possible values: \"autoscale\": The range is automatically adjusted to show the minimum and maximum values of the graphic. \"fromConfiguration\": The range is used by the configured min and max properties. \"fromSource\": The range is used by the configured limits of the node binding.",
+    "values": [
+      "\"autoscale\": The range is automatically adjusted to show the minimum and maximum values of the graphic.",
+      "\"fromConfiguration\": The range is used by the configured min and max properties.",
+      "\"fromSource\": The range is used by the configured limits of the node binding."
+    ]
+  },
+  "EnumShowData": {
+    "name": "ShowData",
+    "id": "EnumShowData",
+    "description": "ShowData defines whether and in which way a value is displayed on the widget. A use case is property showData for widget PieChart. Possible values: \"percentage\": The value is displayed as a percentage. \"value\": The value is displayed. \"none\": The value is not displayed.",
+    "values": [
+      "\"percentage\": The value is displayed as a percentage.",
+      "\"value\": The value is displayed.",
+      "\"none\": The value is not displayed."
+    ]
+  },
+  "EnumSizeMode": {
+    "name": "SizeMode",
+    "id": "EnumSizeMode",
+    "description": "\"SizeMode\" is used when displaying images on widgets. It defines what happens if the image to be displayed is smaller or larger than the area available in the widget. Possible values: \"contain\": The image is resized until it fills the largest possible area in the available area but is not yet truncated on any side. The aspect ratio of the image is not modified. \"cover\": The size of the image is modified such that it takes up the entire space in the available area. The image will be truncated if necessary. The aspect ratio of the image is not modified. \"fill\": The image is distorted until it fills the entire space in the available area. The image will not be truncated but the aspect ratio will be modified.",
+    "values": [
+      "\"contain\": The image is resized until it fills the largest possible area in the available area but is not yet truncated on any side. The aspect ratio of the image is not modified.",
+      "\"cover\": The size of the image is modified such that it takes up the entire space in the available area. The image will be truncated if necessary. The aspect ratio of the image is not modified.",
+      "\"fill\": The image is distorted until it fills the entire space in the available area. The image will not be truncated but the aspect ratio will be modified."
+    ]
+  },
+  "EnumSortDirection": {
+    "name": "SortDirection",
+    "id": "EnumSortDirection",
+    "description": "SortDirection defines whether the items are sorted in ascending or descending order. A use case is property sortOrder for widget AlarmLine. Possible values: ascending: Sorts by the first triggered alarm. descending: Sorts by the last triggered alarm. ascendingBySeverity: Sorts the alarms by the highest priority status, then with the highest severity and which was triggered first. descendingBySeverity: Sorts alarms by the highest priority status, then by the highest severity and then the last one that was triggered.",
+    "values": [
+      "ascending: Sorts by the first triggered alarm.",
+      "descending: Sorts by the last triggered alarm.",
+      "ascendingBySeverity: Sorts the alarms by the highest priority status, then with the highest severity and which was triggered first.",
+      "descendingBySeverity: Sorts alarms by the highest priority status, then by the highest severity and then the last one that was triggered."
+    ]
+  },
+  "EnumStepItemSource": {
+    "name": "StepItemSource",
+    "id": "EnumStepItemSource",
+    "description": "StepItemSource defines whether a step is newly inserted in a sequence or whether an existing step should be repositioned. Possible values: New: A new step is added in a sequence. Existing: An existing step in the sequence is repositioned.",
+    "values": [
+      "New: A new step is added in a sequence.",
+      "Existing: An existing step in the sequence is repositioned."
+    ]
+  },
+  "EnumTabPosition": {
+    "name": "TabPosition",
+    "id": "EnumTabPosition",
+    "description": "TabPosition defines the alignment of tabs. A use case is property tabPosition for widget TabControl. Possible values: top: Tabs are positioned in the upper area. bottom: The tabs are arranged in the lower area. left: The tabs are arranged in the left area. right: The tabs are arranged in the right area.",
+    "values": [
+      "top: Tabs are positioned in the upper area.",
+      "bottom: The tabs are arranged in the lower area.",
+      "left: The tabs are arranged in the left area.",
+      "right: The tabs are arranged in the right area."
+    ]
+  },
+  "EnumTableConfigurationType": {
+    "name": "TableConfigurationType",
+    "id": "EnumTableConfigurationType",
+    "description": "TableConfigurationType defines the type of a configuration dialog box. A use case is type Argument of action OpenConfiguration of widget Table. Possible values: Filtering: Used if a dialog box should be opened for filtering.",
+    "values": [
+      "Filtering: Used if a dialog box should be opened for filtering."
+    ]
+  },
+  "EnumTextAlign": {
+    "name": "TextAlign",
+    "id": "EnumTextAlign",
+    "description": "TextAlign controls the horizontal alignment of text to be displayed in the available area. Possible values: \"center\": The text is aligned to the center of the area. \"left\": Text is aligned to the left edge of the area. \"right\": Text is aligned to the right edge of the area.",
+    "values": [
+      "\"center\": The text is aligned to the center of the area.",
+      "\"left\": Text is aligned to the left edge of the area.",
+      "\"right\": Text is aligned to the right edge of the area."
+    ]
+  },
+  "EnumTextAlignmentAll": {
+    "name": "TextAlignmentAll",
+    "id": "EnumTextAlignmentAll",
+    "description": "TextAlignmentAll controls the position of the text to be displayed in the available area. \"left top\": Text is aligned to the left margin in the top area. \"left\": Text is aligned to the left margin in the middle of the area. \"left bottom\": Text is aligned to the left margin in the bottom area. \"center top\": Text is aligned in the center at the top of the area. \"center\": The text is aligned in the center of the area. \"center bottom\": Text is aligned in the center at the bottom of the area. \"right top\": Text is aligned to the right margin in the upper area. \"right\": Text is aligned to the right edge in the center of the area. \"right bottom\": Text is aligned to the right edge in the bottom area.",
+    "values": [
+      "\"left top\": Text is aligned to the left margin in the top area.",
+      "\"left\": Text is aligned to the left margin in the middle of the area.",
+      "\"left bottom\": Text is aligned to the left margin in the bottom area.",
+      "\"center top\": Text is aligned in the center at the top of the area.",
+      "\"center\": The text is aligned in the center of the area.",
+      "\"center bottom\": Text is aligned in the center at the bottom of the area.",
+      "\"right top\": Text is aligned to the right margin in the upper area.",
+      "\"right\": Text is aligned to the right edge in the center of the area.",
+      "\"right bottom\": Text is aligned to the right edge in the bottom area."
+    ]
+  },
+  "EnumTickStyle": {
+    "name": "TickStyle",
+    "id": "EnumTickStyle",
+    "description": "TickStyle sets the positioning of the step marker of an axis. A use case is property tickPosition for widget BasicSlider. Possible values: \"bottom\": Display in the bottom area. \"none\": No display. \"top\": Display in the upper area. \"topbottom\": Display in the upper and lower area.",
+    "values": [
+      "\"bottom\": Display in the bottom area.",
+      "\"none\": No display.",
+      "\"top\": Display in the upper area.",
+      "\"topbottom\": Display in the upper and lower area."
+    ]
+  },
+  "EnumUserListItemType": {
+    "name": "UserListItemType",
+    "id": "EnumUserListItemType",
+    "description": "This data type can be used to define which user information can be displayed in a column in widget UserList. Possible values: UserName: Username FullName: Full name, first name + last name Roles: User role IsAdmin: Shows an image indicating whether user is an admin isLocked: Shows an image indicating whether user is locked LastLogin: Date/Time in UTC when the user was last logged in",
+    "values": [
+      "UserName: Username",
+      "FullName: Full name, first name + last name",
+      "Roles: User role",
+      "IsAdmin: Shows an image indicating whether user is an admin",
+      "isLocked: Shows an image indicating whether user is locked",
+      "LastLogin: Date/Time in UTC when the user was last logged in"
+    ]
+  },
+  "EnumVerticalAlign": {
+    "name": "VerticalAlign",
+    "id": "EnumVerticalAlign",
+    "description": "VerticalAlign is used to define the vertical alignment of child widgets in container widgets. VerticalAlign is defined at the child widget. A use case is property axisPosition in widget LineChartIndexAxis. Possible values: \"bottom\": The child widget is aligned to the lower boundary of the container widget. \"top\": The child widget is aligned to the top boundary of the container widget.",
+    "values": [
+      "\"bottom\": The child widget is aligned to the lower boundary of the container widget.",
+      "\"top\": The child widget is aligned to the top boundary of the container widget."
+    ]
+  },
+  "EnumVideoPlayerPreload": {
+    "name": "VideoPlayerPreload",
+    "id": "EnumVideoPlayerPreload",
+    "description": "VideoPlayerPreload defines which video data should be preloaded. A use case is property preload for widget VideoPlayer. Possible values: auto: The video should be preloaded. metadata: The metadata of the video should be preloaded. none: The video should not be preloaded.",
+    "values": [
+      "auto: The video should be preloaded.",
+      "metadata: The metadata of the video should be preloaded.",
+      "none: The video should not be preloaded."
+    ]
+  },
+  "EnumXAxisOrientation": {
+    "name": "XAxisOrientation",
+    "id": "EnumXAxisOrientation",
+    "description": "XAxisOrientation defines the complete orientation of a widget. A use case is property orientation for widget ProfileGeneratorXAxis. Possible values: \"LeftToRight\": Orientation from left to right. \"RightToLeft\": Orientation from right to left.",
+    "values": [
+      "\"LeftToRight\": Orientation from left to right.",
+      "\"RightToLeft\": Orientation from right to left."
+    ]
+  },
+  "EnumYAxisOrientation": {
+    "name": "YAxisOrientation",
+    "id": "EnumYAxisOrientation",
+    "description": "YAxisOrientation defines the complete orientation of a widget. A use case is property orientation for widget ProfileGeneratorYAxis. Possible values: \"BottomToTop\": Orientation from bottom to top. \"TopToBottom\": Orientation from top to bottom.",
+    "values": [
+      "\"BottomToTop\": Orientation from bottom to top.",
+      "\"TopToBottom\": Orientation from top to bottom."
+    ]
+  },
+  "EnumZoomType": {
+    "name": "ZoomType",
+    "id": "EnumZoomType",
+    "description": "ZoomType is used when assigning pieces of content to pages or dialog boxes. This defines how to proceed if the assigned piece of content is smaller or larger than the area available to it in the page / dialog box. Possible values: zoomMode=\"original\": The piece of content is displayed in its original size. zoomMode=\"contain\": The piece of content is resized until it fills the largest possible area in the available area but is not yet truncated on any side. The aspect ratio of the piece of content is not modified. zoomMode=\"cover\": The size of the piece of content is modified such that it takes up the entire space in the available area. If necessary, the piece of content is truncated. The aspect ratio of the piece of content is not modified. Note: Specifying \"zoomMode\" is optional. If no zoomMode is specified, the piece of content is displayed in its original size.",
+    "values": [
+      "zoomMode=\"original\": The piece of content is displayed in its original size.",
+      "zoomMode=\"contain\": The piece of content is resized until it fills the largest possible area in the available area but is not yet truncated on any side. The aspect ratio of the piece of content is not modified.",
+      "zoomMode=\"cover\": The size of the piece of content is modified such that it takes up the entire space in the available area. If necessary, the piece of content is truncated. The aspect ratio of the piece of content is not modified."
+    ]
+  }
+}

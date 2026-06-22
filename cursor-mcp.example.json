@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mappview-widgets": {
+      "command": "python",
+      "args": [
+        "D:/BRAutomation/AS63/AS6/Help-en/Data/visualization/mappview-ai-kb/mcp-server/server.py"
+      ]
+    }
+  }
+}
